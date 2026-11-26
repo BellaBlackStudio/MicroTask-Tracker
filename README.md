@@ -11,6 +11,47 @@
 
 MicroTask Tracker is an Android productivity app designed by **BellaBlackStudio** for microtask workers, AI training contributors, paid study participants and freelancers. It brings work time, task records, earnings and payment status together in one place.
 
+## Screenshots
+
+Actual v0.3.1 screenshots using fictional demonstration data. Rates are not official.
+
+<table>
+  <tr>
+    <th>Dashboard</th>
+    <th>Time tracking</th>
+    <th>Earnings calculation</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/en/01_Dashboard.png" width="220" alt="Dashboard"></td>
+    <td><img src="screenshots/en/03_Timer.png" width="220" alt="Time tracking"></td>
+    <td><img src="screenshots/en/05_Earnings_Calculation.png" width="220" alt="Earnings calculation"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Payments</th>
+    <th>Statistics</th>
+    <th>Platforms</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/en/06_Payments.png" width="220" alt="Payments"></td>
+    <td><img src="screenshots/en/07_Statistics.png" width="220" alt="Statistics"></td>
+    <td><img src="screenshots/en/08_Platforms.png" width="220" alt="Platforms"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Dark mode</th>
+    <th>Settings</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/en/10_Dark_Mode.png" width="220" alt="Dark mode"></td>
+    <td><img src="screenshots/en/11_Settings.png" width="220" alt="Settings"></td>
+  </tr>
+</table>
+
 ## Key features
 
 - Custom platforms, categories and task history.
@@ -20,7 +61,8 @@ MicroTask Tracker is an Android productivity app designed by **BellaBlackStudio*
 - Automatic earnings calculations, historical rates and hourly profitability.
 - Pending, approved, paid and rejected payment states.
 - Dashboard and statistics with separate currency totals.
-- CSV export and JSON backup and restore.
+- Excel (.xlsx) export with five sheets: Summary, Tasks, Platforms, Payments and Statistics.
+- Localized CSV export and JSON backup and restore.
 - English and Spanish interfaces; light and dark themes.
 - Offline operation without a mandatory account.
 
@@ -41,9 +83,18 @@ An AI-assisted development project combining product planning, UX decisions, ite
 
 ## Quality and status
 
-The v0.3.0 baseline passed 13 unit tests and 11 instrumented tests, with zero Android Lint errors, according to the development reports. Manual checks covered task editing, timers, payment changes, currency separation and persistence. The final icon integration also passed 13 unit tests.
+**Development version: 0.3.1** · Pre-release.
 
-**Status:** pre-release. Export usability improvements and additional device and accessibility checks are pending validation. Google Play publication has not yet taken place.
+| Check | Result |
+| --- | --- |
+| Unit tests | 20/20 passed |
+| Instrumented tests | 14/14 passed |
+| Android Lint | 0 errors; 12 informational warnings |
+| Spanish CSV and XLSX exports | Opening verified in Excel for the web |
+
+Results based on development reports and manual checks. Tested workflows include task creation and editing, timers, payment status changes, currency separation and data persistence.
+
+XLSX presentation refinements, hourly profitability review, physical device, tablet and TalkBack validation remain pending. The app has not yet been published on Google Play.
 
 ## Privacy and availability
 

@@ -11,6 +11,47 @@
 
 MicroTask Tracker es una aplicación Android de productividad diseñada por **BellaBlackStudio** para trabajadores de microtareas, colaboradores en entrenamiento de IA, participantes en estudios remunerados y profesionales freelance. Reúne el tiempo trabajado, las tareas, los ingresos y el estado de los pagos en un solo lugar.
 
+## Capturas de pantalla
+
+Capturas reales de la versión 0.3.1 con datos ficticios de demostración. Las tarifas no son oficiales.
+
+<table>
+  <tr>
+    <th>Inicio</th>
+    <th>Cronómetro</th>
+    <th>Cálculo de ingresos</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/es/01_Dashboard.png" width="220" alt="Inicio"></td>
+    <td><img src="screenshots/es/03_Timer.png" width="220" alt="Cronómetro"></td>
+    <td><img src="screenshots/es/05_Earnings_Calculation.png" width="220" alt="Cálculo de ingresos"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Pagos</th>
+    <th>Estadísticas</th>
+    <th>Plataformas</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/es/06_Payments.png" width="220" alt="Pagos"></td>
+    <td><img src="screenshots/es/07_Statistics.png" width="220" alt="Estadísticas"></td>
+    <td><img src="screenshots/es/08_Platforms.png" width="220" alt="Plataformas"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Modo oscuro</th>
+    <th>Configuración</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/es/10_Dark_Mode.png" width="220" alt="Modo oscuro"></td>
+    <td><img src="screenshots/es/11_Settings.png" width="220" alt="Configuración"></td>
+  </tr>
+</table>
+
 ## Funcionalidades principales
 
 - Plataformas personalizadas, categorías e historial de tareas.
@@ -20,7 +61,8 @@ MicroTask Tracker es una aplicación Android de productividad diseñada por **Be
 - Cálculo automático de ingresos, tarifas históricas y rentabilidad por hora.
 - Estados de pago pendiente, aprobado, cobrado y rechazado.
 - Panel de actividad y estadísticas con importes separados por moneda.
-- Exportación CSV y creación y restauración de copias JSON.
+- Exportación a Excel (.xlsx) con cinco hojas: Resumen, Tareas, Plataformas, Pagos y Estadísticas.
+- Exportación CSV localizada y creación y restauración de copias JSON.
 - Interfaz en español e inglés; temas claro y oscuro.
 - Funcionamiento sin conexión y sin registro obligatorio.
 
@@ -41,9 +83,18 @@ Proyecto de desarrollo asistido por IA que combina planificación de producto, d
 
 ## Calidad y estado
 
-Según los informes de desarrollo, la versión base v0.3.0 superó 13 pruebas unitarias y 11 instrumentadas, con cero errores de Android Lint. Las comprobaciones manuales incluyeron edición de tareas, cronómetro, cambios de estado de pago, separación de monedas y persistencia. La integración del icono definitivo también superó 13 pruebas unitarias.
+**Versión de desarrollo: 0.3.1** · Fase previa a publicación.
 
-**Estado:** fase previa a publicación. Las mejoras de exportación y las comprobaciones adicionales de dispositivos y accesibilidad están pendientes de validación. La aplicación todavía no se ha publicado en Google Play.
+| Comprobación | Resultado |
+| --- | --- |
+| Pruebas unitarias | 20/20 superadas |
+| Pruebas instrumentadas | 14/14 superadas |
+| Android Lint | 0 errores; 12 avisos informativos |
+| Exportaciones españolas CSV y XLSX | Apertura comprobada en Excel web |
+
+Resultados según los informes de desarrollo y las comprobaciones manuales. Se han probado el registro y edición de tareas, el cronómetro, los cambios de estado de pago, la separación de monedas y la persistencia de datos.
+
+Quedan pendientes ajustes de presentación del XLSX, revisión del criterio de rentabilidad, validación en dispositivos físicos, tablets y TalkBack. La aplicación aún no se ha publicado en Google Play.
 
 ## Privacidad y disponibilidad
 

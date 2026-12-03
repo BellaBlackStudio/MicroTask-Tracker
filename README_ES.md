@@ -13,7 +13,7 @@ MicroTask Tracker es una aplicación Android de productividad diseñada por **Be
 
 ## Capturas de pantalla
 
-Capturas reales de la versión 0.3.1 con datos ficticios de demostración. Las tarifas no son oficiales.
+Capturas definitivas de la versión 0.3.2 con datos ficticios de demostración. Las tarifas no son oficiales.
 
 <table>
   <tr>
@@ -64,7 +64,14 @@ Capturas reales de la versión 0.3.1 con datos ficticios de demostración. Las t
 - Exportación a Excel (.xlsx) con cinco hojas: Resumen, Tareas, Plataformas, Pagos y Estadísticas.
 - Exportación CSV localizada y creación y restauración de copias JSON.
 - Interfaz en español e inglés; temas claro y oscuro.
-- Funcionamiento sin conexión y sin registro obligatorio.
+- Funcionamiento totalmente sin conexión y sin registro obligatorio.
+
+## Ejemplos de exportación
+
+Todos los archivos de ejemplo contienen exclusivamente datos ficticios de demostración.
+
+- Español: [Excel (.xlsx)](samples/MicroTaskTracker_Demo_ES.xlsx) · [CSV](samples/MicroTaskTracker_Demo_ES.csv)
+- Inglés: [Excel (.xlsx)](samples/MicroTaskTracker_Demo_EN.xlsx) · [CSV](samples/MicroTaskTracker_Demo_EN.csv)
 
 ## Tecnologías
 
@@ -83,24 +90,32 @@ Proyecto de desarrollo asistido por IA que combina planificación de producto, d
 
 ## Calidad y estado
 
-**Versión de desarrollo: 0.3.1** · Fase previa a publicación.
+**Versión 0.3.2** · Desarrollo técnico finalizado · Publicación comercial pendiente.
 
 | Comprobación | Resultado |
 | --- | --- |
-| Pruebas unitarias | 20/20 superadas |
-| Pruebas instrumentadas | 14/14 superadas |
+| Pruebas unitarias | 27/27 superadas |
+| Pruebas instrumentadas | 20/20 superadas |
 | Android Lint | 0 errores; 12 avisos informativos |
-| Exportaciones españolas CSV y XLSX | Apertura comprobada en Excel web |
+| Validación funcional en dispositivo físico | Superada |
+| Validación básica con TalkBack | Completada |
+| Funcionamiento sin conexión | Verificado |
+| Actualización sin pérdida de datos | Verificada |
+| Exportaciones en español e inglés | Verificadas |
 
-Resultados según los informes de desarrollo y las comprobaciones manuales. Se han probado el registro y edición de tareas, el cronómetro, los cambios de estado de pago, la separación de monedas y la persistencia de datos.
+Los resultados automatizados anteriores corresponden a la Fase 4C. Posteriormente se corrigió la APK para utilizar la firma debug original y se completó su validación manual en un dispositivo físico; las baterías automatizadas no se repitieron después de esa corrección exclusiva de firma. La actualización conservó plataformas, tareas y preferencias, y la validación manual final confirmó la localización corregida, los textos introducidos por la persona usuaria, los cálculos económicos y las exportaciones.
 
-Quedan pendientes ajustes de presentación del XLSX, revisión del criterio de rentabilidad, validación en dispositivos físicos, tablets y TalkBack. La aplicación aún no se ha publicado en Google Play.
+Consulta el [historial público de versiones](CHANGELOG_ES.md) para ver todos los cambios.
 
 ## Privacidad y disponibilidad
 
-La aplicación almacena sus registros localmente y no exige una cuenta. Es una herramienta de seguimiento independiente, no una plataforma de empleo ni un procesador de pagos, y no está afiliada a plataformas de microtareas.
+La aplicación almacena sus registros localmente, funciona sin conexión a Internet y no exige una cuenta. Es una herramienta de seguimiento independiente, no una plataforma de empleo ni un procesador de pagos, y no está afiliada a plataformas de microtareas.
 
-Este repositorio es un escaparate público del producto. No distribuye el código fuente ni las compilaciones de depuración.
+Lee la [Política de privacidad en español](Privacy_Policy_ES.md) o la [Privacy Policy en inglés](Privacy_Policy_EN.md).
+
+Este repositorio es un escaparate público del producto. No distribuye código fuente, archivos APK, claves de firma ni compilaciones de depuración. La aplicación todavía no se ha publicado en Google Play.
+
+Contacto: [bellablackstudio@gmail.com](mailto:bellablackstudio@gmail.com)
 
 ---
 

@@ -4,6 +4,17 @@ Developed by BellaBlackStudio · [Español](CHANGELOG_ES.md)
 
 This public changelog documents pre-release development milestones. The app is not yet available on Google Play.
 
+## 0.3.2 — Technical completion and final validation
+- Improved scrolling clearance in Tasks and Platforms, responsive Statistics layouts and accessibility at large font sizes.
+- Added localized, accessible names for all platform colors and refined English rate terminology across the interface and exports.
+- Hardened decimal amount parsing and improved long Excel headers while preserving historical values, calculations and file formats.
+- Refined Android backup rules: local Room and DataStore records are excluded from cloud backup, while compatible device-to-device transfer remains supported; manual JSON backup and restore are unchanged.
+- Corrected the English income-distribution heading, the complete restore dialog and unintended partial translation of user-entered names, titles and categories.
+- Regenerated and verified the final Spanish and English screenshots and demonstration exports using fictional data only.
+- Phase 4C automated validation passed 27/27 unit tests and 20/20 instrumented tests; Android Lint reported 0 errors and 12 informational warnings.
+- After Phase 4C, the APK was corrected to use the original debug signature and manually validated on a physical device without data loss. Offline operation, basic TalkBack use and Spanish/English exports were also verified. The automated suites were not rerun after the signature-only correction.
+- Technical development is complete. Production signing, the release AAB, Google Play listing and commercial publication remain pending.
+
 ## 0.3.1 — Export improvements
 - Native offline Excel (.xlsx) export with five worksheets: Summary, Tasks, Platforms, Payments and Statistics.
 - Localized CSV export with readable dates, durations, monetary amounts and formula-injection protection.
@@ -31,7 +42,7 @@ This public changelog documents pre-release development milestones. The app is n
 - Offline local storage, light and dark themes, CSV export and JSON backup/restore.
 
 ## Before public release
-- Complete remaining export checks, physical-device testing and accessibility validation.
-- Finalize privacy documentation and Google Play release preparation.
+- Create and securely retain the production signing key, then generate the release AAB.
+- Complete the Google Play listing, Data safety form and commercial publication process.
 
 Contact: bellablackstudio@gmail.com

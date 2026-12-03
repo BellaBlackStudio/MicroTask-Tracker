@@ -13,7 +13,7 @@ MicroTask Tracker is an Android productivity app designed by **BellaBlackStudio*
 
 ## Screenshots
 
-Actual v0.3.1 screenshots using fictional demonstration data. Rates are not official.
+Final v0.3.2 screenshots using fictional demonstration data. Rates are not official.
 
 <table>
   <tr>
@@ -64,7 +64,14 @@ Actual v0.3.1 screenshots using fictional demonstration data. Rates are not offi
 - Excel (.xlsx) export with five sheets: Summary, Tasks, Platforms, Payments and Statistics.
 - Localized CSV export and JSON backup and restore.
 - English and Spanish interfaces; light and dark themes.
-- Offline operation without a mandatory account.
+- Fully offline operation without a mandatory account.
+
+## Export samples
+
+All sample files contain fictional demonstration data only.
+
+- English: [Excel (.xlsx)](samples/MicroTaskTracker_Demo_EN.xlsx) · [CSV](samples/MicroTaskTracker_Demo_EN.csv)
+- Spanish: [Excel (.xlsx)](samples/MicroTaskTracker_Demo_ES.xlsx) · [CSV](samples/MicroTaskTracker_Demo_ES.csv)
 
 ## Technology
 
@@ -83,24 +90,32 @@ An AI-assisted development project combining product planning, UX decisions, ite
 
 ## Quality and status
 
-**Development version: 0.3.1** · Pre-release.
+**Version 0.3.2** · Technical development completed · Commercial publication pending.
 
 | Check | Result |
 | --- | --- |
-| Unit tests | 20/20 passed |
-| Instrumented tests | 14/14 passed |
+| Unit tests | 27/27 passed |
+| Instrumented tests | 20/20 passed |
 | Android Lint | 0 errors; 12 informational warnings |
-| Spanish CSV and XLSX exports | Opening verified in Excel for the web |
+| Physical-device functional validation | Passed |
+| Basic TalkBack validation | Completed |
+| Offline operation | Verified |
+| Update without data loss | Verified |
+| Spanish and English exports | Verified |
 
-Results based on development reports and manual checks. Tested workflows include task creation and editing, timers, payment status changes, currency separation and data persistence.
+The automated results above correspond to Phase 4C. The APK was subsequently corrected to use the original debug signature and then manually validated on a physical device; the automated suites were not rerun after this signature-only correction. The update preserved platforms, tasks and preferences, and the final manual validation confirmed the corrected localization, user-entered text, economic calculations and exports.
 
-XLSX presentation refinements, hourly profitability review, physical device, tablet and TalkBack validation remain pending. The app has not yet been published on Google Play.
+See the [public changelog](CHANGELOG.md) for the full version history.
 
 ## Privacy and availability
 
-The app stores its records locally and does not require an account. This is an independent tracking tool, not a job marketplace or payment processor, and is not affiliated with microtask platforms.
+The app stores its records locally, works without an internet connection and does not require an account. This is an independent tracking tool, not a job marketplace or payment processor, and is not affiliated with microtask platforms.
 
-This repository is a public product showcase. Application source code and debug builds are not distributed here.
+Read the [Privacy Policy in English](Privacy_Policy_EN.md) or the [Política de privacidad en español](Privacy_Policy_ES.md).
+
+This repository is a public product showcase. Application source code, APK files, signing keys and debug builds are not distributed here. The app has not yet been published on Google Play.
+
+Contact: [bellablackstudio@gmail.com](mailto:bellablackstudio@gmail.com)
 
 ---
 

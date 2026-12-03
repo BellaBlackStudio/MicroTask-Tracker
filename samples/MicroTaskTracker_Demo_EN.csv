@@ -1,0 +1,43 @@
+﻿ID,Platform,Title,Category,Date,Time worked,Processed audio duration,Processed units,Compensation method,Applied rate,Rate unit,Automatically calculated amount,Manual override,Final generated amount,Currency,Payment status,Payment date,Notes
+1,Zyka AI,Audio segmentation · batch 01,Audio,10/28/2026 8:28 AM,0:08:00,0:10:00,,Per audio minute,0.08,audio minute,0.80,No,0.80,EUR,Paid,10/30/2026 8:28 AM,Fictitious record for portfolio demonstration.
+2,Prolific,Decision-making study · batch 02,Paid studies,11/04/2026 5:17 AM,0:16:07,,,Per task,4.25,task,4.25,No,4.25,GBP,Paid,11/07/2026 5:17 AM,Fictitious record for portfolio demonstration.
+3,Outlier,AI response evaluation · batch 03,AI evaluation,11/11/2026 2:06 AM,0:24:14,,,Per work hour,10.50,work hour,4.24,No,4.24,USD,Approved,,Fictitious record for portfolio demonstration.
+4,UserTesting,Mobile usability test · batch 04,Usability testing,11/17/2026 10:55 PM,0:32:21,,,Fixed amount,7.50,fixed amount,7.50,No,7.50,USD,Pending,,Fictitious record for portfolio demonstration.
+5,DataVista Demo,Record validation · batch 05,Data verification,11/24/2026 7:44 PM,0:40:28,,127,Per processed unit,0.04,unit,5.08,No,5.08,EUR,Paid,11/26/2026 7:28 AM,Fictitious record for portfolio demonstration.
+6,Zyka AI,Short transcription · batch 06,Transcription,11/01/2026 5:23 PM,0:48:35,0:41:35,,Per audio hour,5.20,audio hour,3.60,No,3.60,EUR,Approved,,Fictitious record for portfolio demonstration.
+7,Prolific,Digital habits survey · batch 07,Paid studies,11/09/2026 7:12 AM,0:56:42,,,Fixed amount,3.50,fixed amount,3.50,No,3.50,GBP,Pending,,Fictitious record for portfolio demonstration.
+8,Outlier,Instruction comparison · batch 08,AI evaluation,11/16/2026 4:01 AM,0:09:49,,,Per task,6.50,task,6.50,Yes,6.75,USD,Paid,11/20/2026 4:01 AM,Fictitious record for portfolio demonstration.
+9,UserTesting,Purchase flow review · batch 09,Usability testing,11/23/2026 12:50 AM,0:17:56,,,Per task,9.00,task,9.00,No,9.00,USD,Rejected,,Fictitious record for portfolio demonstration.
+10,DataVista Demo,Image classification · batch 10,Classification,10/30/2026 9:39 PM,0:26:03,,242,Per processed unit,0.05,unit,12.10,No,12.10,EUR,Pending,,Fictitious record for portfolio demonstration.
+11,Zyka AI,Snippet verification · batch 11,Data verification,11/06/2026 7:18 PM,0:34:10,,265,Per processed unit,0.03,unit,7.95,No,7.95,EUR,Paid,11/08/2026 7:18 PM,Fictitious record for portfolio demonstration.
+12,Prolific,Visual attention test · batch 12,Paid studies,11/13/2026 4:07 PM,0:42:17,,,Per task,5.25,task,5.25,No,5.25,GBP,Paid,11/16/2026 4:07 PM,Fictitious record for portfolio demonstration.
+13,Outlier,Image classification · batch 13,Classification,11/21/2026 5:56 AM,0:50:24,,71,Per processed unit,0.05,unit,3.55,No,3.55,USD,Approved,,Fictitious record for portfolio demonstration.
+14,UserTesting,Prototype evaluation · batch 14,Usability testing,10/29/2026 2:45 AM,0:58:31,,,Fixed amount,8.25,fixed amount,8.25,No,8.25,USD,Pending,,Fictitious record for portfolio demonstration.
+15,DataVista Demo,Data quality control · batch 15,Data verification,11/05/2026 12:24 AM,0:11:38,,,Per work hour,9.00,work hour,1.74,No,1.74,EUR,Paid,11/11/2026 12:24 AM,Fictitious record for portfolio demonstration.
+16,Zyka AI,Audio segmentation · batch 16,Audio,11/11/2026 9:13 PM,0:19:45,0:21:25,,Per audio minute,0.08,audio minute,1.71,No,1.71,EUR,Approved,,Fictitious record for portfolio demonstration.
+17,Prolific,Decision-making study · batch 17,Paid studies,11/18/2026 6:02 PM,0:27:52,,,Per task,4.25,task,4.25,No,4.25,GBP,Pending,,Fictitious record for portfolio demonstration.
+18,Outlier,AI response evaluation · batch 18,AI evaluation,11/26/2026 7:51 AM,0:35:59,,,Per work hour,10.50,work hour,6.30,No,6.30,USD,Paid,11/26/2026 7:28 AM,Fictitious record for portfolio demonstration.
+19,UserTesting,Mobile usability test · batch 19,Usability testing,11/03/2026 4:40 AM,0:44:06,,,Fixed amount,7.50,fixed amount,7.50,No,7.50,USD,Rejected,,Fictitious record for portfolio demonstration.
+20,DataVista Demo,Record validation · batch 20,Data verification,11/10/2026 2:19 AM,0:52:13,,232,Per processed unit,0.04,unit,9.28,Yes,9.13,EUR,Pending,,Fictitious record for portfolio demonstration.
+21,Zyka AI,Short transcription · batch 21,Transcription,11/16/2026 11:08 PM,1:00:20,0:11:20,,Per audio hour,5.20,audio hour,0.98,No,0.98,EUR,Paid,11/18/2026 11:08 PM,Fictitious record for portfolio demonstration.
+22,Prolific,Digital habits survey · batch 22,Paid studies,11/23/2026 7:57 PM,0:13:27,,,Fixed amount,3.50,fixed amount,3.50,No,3.50,GBP,Paid,11/26/2026 7:28 AM,Fictitious record for portfolio demonstration.
+23,Outlier,Instruction comparison · batch 23,AI evaluation,10/31/2026 4:46 PM,0:21:34,,,Per task,6.50,task,6.50,No,6.50,USD,Approved,,Fictitious record for portfolio demonstration.
+24,UserTesting,Purchase flow review · batch 24,Usability testing,11/08/2026 7:25 AM,0:29:41,,,Per task,9.00,task,9.00,No,9.00,USD,Pending,,Fictitious record for portfolio demonstration.
+25,DataVista Demo,Image classification · batch 25,Classification,11/15/2026 4:14 AM,0:37:48,,107,Per processed unit,0.05,unit,5.35,No,5.35,EUR,Paid,11/21/2026 4:14 AM,Fictitious record for portfolio demonstration.
+26,Zyka AI,Snippet verification · batch 26,Data verification,11/22/2026 1:03 AM,0:45:55,,130,Per processed unit,0.03,unit,3.90,No,3.90,EUR,Approved,,Fictitious record for portfolio demonstration.
+27,Prolific,Visual attention test · batch 27,Paid studies,10/29/2026 9:52 PM,0:54:02,,,Per task,5.25,task,5.25,No,5.25,GBP,Pending,,Fictitious record for portfolio demonstration.
+28,Outlier,Image classification · batch 28,Classification,11/05/2026 6:41 PM,1:02:09,,176,Per processed unit,0.05,unit,8.80,No,8.80,USD,Paid,11/09/2026 6:41 PM,Fictitious record for portfolio demonstration.
+29,UserTesting,Prototype evaluation · batch 29,Usability testing,11/12/2026 4:20 PM,0:15:16,,,Fixed amount,8.25,fixed amount,8.25,No,8.25,USD,Rejected,,Fictitious record for portfolio demonstration.
+30,DataVista Demo,Data quality control · batch 30,Data verification,11/20/2026 6:09 AM,0:23:23,,,Per work hour,9.00,work hour,3.51,No,3.51,EUR,Pending,,Fictitious record for portfolio demonstration.
+31,Zyka AI,Audio segmentation · batch 31,Audio,10/28/2026 2:58 AM,0:31:30,0:32:50,,Per audio minute,0.08,audio minute,2.63,No,2.63,EUR,Paid,10/30/2026 2:58 AM,Fictitious record for portfolio demonstration.
+32,Prolific,Decision-making study · batch 32,Paid studies,11/03/2026 11:47 PM,0:39:37,,,Per task,4.25,task,4.25,Yes,4.65,GBP,Paid,11/06/2026 11:47 PM,Fictitious record for portfolio demonstration.
+33,Outlier,AI response evaluation · batch 33,AI evaluation,11/10/2026 9:26 PM,0:47:44,,,Per work hour,10.50,work hour,8.35,No,8.35,USD,Approved,,Fictitious record for portfolio demonstration.
+34,UserTesting,Mobile usability test · batch 34,Usability testing,11/17/2026 6:15 PM,0:55:51,,,Fixed amount,7.50,fixed amount,7.50,No,7.50,USD,Pending,,Fictitious record for portfolio demonstration.
+35,DataVista Demo,Record validation · batch 35,Data verification,11/25/2026 8:04 AM,0:08:58,,97,Per processed unit,0.04,unit,3.88,No,3.88,EUR,Paid,11/26/2026 7:28 AM,Fictitious record for portfolio demonstration.
+36,Zyka AI,Short transcription · batch 36,Transcription,11/02/2026 4:53 AM,0:17:05,0:22:45,,Per audio hour,5.20,audio hour,1.97,No,1.97,EUR,Approved,,Fictitious record for portfolio demonstration.
+37,Prolific,Digital habits survey · batch 37,Paid studies,11/09/2026 1:42 AM,0:25:12,,,Fixed amount,3.50,fixed amount,3.50,No,3.50,GBP,Pending,,Fictitious record for portfolio demonstration.
+38,Outlier,Instruction comparison · batch 38,AI evaluation,11/15/2026 11:21 PM,0:33:19,,,Per task,6.50,task,6.50,No,6.50,USD,Paid,11/19/2026 11:21 PM,Fictitious record for portfolio demonstration.
+39,UserTesting,Purchase flow review · batch 39,Usability testing,11/22/2026 8:10 PM,0:41:26,,,Per task,9.00,task,9.00,No,9.00,USD,Rejected,,Fictitious record for portfolio demonstration.
+40,DataVista Demo,Image classification · batch 40,Classification,10/30/2026 4:59 PM,0:49:33,,212,Per processed unit,0.05,unit,10.60,No,10.60,EUR,Pending,,Fictitious record for portfolio demonstration.
+41,Zyka AI,Snippet verification · batch 41,Data verification,11/07/2026 6:48 AM,0:57:40,,235,Per processed unit,0.03,unit,7.05,No,7.05,EUR,Paid,11/09/2026 6:48 AM,Fictitious record for portfolio demonstration.
+42,Prolific,Visual attention test · batch 42,Paid studies,11/14/2026 4:27 AM,0:10:47,,,Per task,5.25,task,5.25,No,5.25,GBP,Paid,11/17/2026 4:27 AM,Fictitious record for portfolio demonstration.
